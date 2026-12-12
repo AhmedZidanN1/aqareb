@@ -1,1 +1,3 @@
-:root{--bg:#0b0b0c;--fg:#f4f1ea;--card:#151515;--line:rgba(255,255,255,.12);--muted:#c2beb7;--accent:#d4af37;--glow:rgba(212,175,55,.14);--glow2:rgba(212,175,55,.22);}
+:root{--bg:#0a0a0b;--bg2:#131315;--fg:#f5f1e8;--card:#141416;--line:rgba(255,255,255,.10);--muted:#bfb9ae;--accent:#d4af37;--accent2:#f0d98a;--glow:#d4af3724;--glow2:#d4af373d;--radius:6px;--font:"Almarai",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;--font-head:"Amiri","Almarai",system-ui,Tahoma,sans-serif}
+body{font-family:var(--font);line-height:1.9}
+h1,h2,h3,h4,.brand,.sec-h,.hero h1{font-family:var(--font-head);letter-spacing:0}

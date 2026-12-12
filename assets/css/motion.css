@@ -1,0 +1,11 @@
+/* scroll-driven motion layer — aqareb character */
+#sprog{position:fixed;inset-inline:0;top:0;height:3px;z-index:60;background:transparent;pointer-events:none}
+#sprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));transform-origin:right center;transition:width .08s linear}
+[data-motion] .rv{opacity:0;transform:translate3d(0,34px,0) scale(.96);transition:opacity .9s cubic-bezier(.16,.84,.28,1),transform .9s cubic-bezier(.16,.84,.28,1);will-change:opacity,transform}
+[data-motion] .rv.in{opacity:1;transform:none}
+html[data-motion="1"] .card img{transition:transform .6s cubic-bezier(.16,.84,.28,1)}
+html[data-motion="1"] .card:hover img{transform:scale(1.05)} html[data-motion="1"] .hero:after{content:"";position:absolute;inset:auto 0 0;height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent)}
+@media (prefers-reduced-motion: reduce){
+  [data-motion] .rv{opacity:1!important;transform:none!important;clip-path:none!important}
+  html[data-motion="1"] *{animation:none!important}
+}
