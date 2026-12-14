@@ -10,7 +10,7 @@
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var C = window.STORE || {};
   var SLUG = C.slug || '';
-  var DECON_SLUG = "bronze-retro-pendant-watch";
+  var DECON_SLUG = "quartz-pocket-watch-short-chain";
   var DATA = null;
 
   var PALETTES = {
