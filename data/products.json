@@ -229,25 +229,6 @@
    "alt": "أداة فك سوار الساعة — ساعات من متجر aqareb"
   },
   {
-   "name": "ساعة ديجيتال للمكتب",
-   "cat": "watches",
-   "sub": "ساعات",
-   "price_egp": 530,
-   "price_usd": 9.77,
-   "was_egp": 0,
-   "discount": 0,
-   "rating": 0,
-   "evals": 0,
-   "sold": "",
-   "img": "assets/img/digital-desk-clock.webp",
-   "sizes": [],
-   "colors": [],
-   "desc": "ساعة ديجيتال بشاشة كبيرة، بتوضّح الوقت والحرارة.",
-   "mode": "hybrid",
-   "slug": "digital-desk-clock",
-   "alt": "ساعة ديجيتال للمكتب — ساعات من متجر aqareb"
-  },
-  {
    "name": "علبة ساعة مفردة",
    "cat": "watches",
    "sub": "ساعات",
