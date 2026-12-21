@@ -423,7 +423,7 @@
    "name": "حامل موبايل للمكتب",
    "cat": "accessories",
    "sub": "ساعات وإكسسوارات",
-   "price_egp": 1422,
+   "price_egp": 530,
    "price_usd": 26.21,
    "was_egp": 0,
    "discount": 0,
@@ -436,13 +436,18 @@
    "desc": "حامل موبايل للمكتب — بنعرضه بصور من المنتج نفسه، وبنسألك على اللون اللي تحتاجه قبل ما نأكد الطلب.",
    "mode": "hybrid",
    "slug": "desktop-phone-holder-stand",
-   "alt": "حامل موبايل للمكتب — ساعات وإكسسوارات من متجر aqareb"
+   "alt": "حامل موبايل للمكتب — ساعات وإكسسوارات من متجر aqareb",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256812981305085",
+   "supplier_cost_egp": 355,
+   "supplier_price_usd": 6.55
   },
   {
    "name": "فتّاحة علب معلبات ستانلس",
    "cat": "home",
    "sub": "أدوات مائدة",
-   "price_egp": 1412,
+   "price_egp": 525,
    "price_usd": 26.02,
    "was_egp": 0,
    "discount": 0,
@@ -455,13 +460,18 @@
    "desc": "فتّاحة علب يدوية من الستانلس بتفتح المعلبات بسهولة من غير ما تتعب إيدك. مقبض مريح وثابت، ومناسبة للمطبخ والسفر. بنعرضها بصور المنتج نفسه، وبنسألك على التفاصيل قبل ما نأكد الطلب.",
    "mode": "hybrid",
    "slug": "can-opener-stainless-manual",
-   "alt": "فتّاحة علب معلبات ستانلس — أدوات مائدة من متجر aqareb"
+   "alt": "فتّاحة علب معلبات ستانلس — أدوات مائدة من متجر aqareb",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256802406519452",
+   "supplier_cost_egp": 350,
+   "supplier_price_usd": 6.51
   },
   {
    "name": "طقم سباتولا سيليكون حبتين",
    "cat": "home",
    "sub": "أدوات مائدة",
-   "price_egp": 912,
+   "price_egp": 375,
    "price_usd": 16.81,
    "was_egp": 0,
    "discount": 0,
@@ -474,13 +484,18 @@
    "desc": "طقم سباتولا سيليكون مقاوم للحرارة، مش بيخدش الطاسات وغير لاصق، مناسب للقلي والتحريك والخبز. سهل الغسل ويتحفظ في الدرج. بنعرضه بصور المنتج نفسه، وبنسألك على اللون قبل ما نأكد الطلب.",
    "mode": "hybrid",
    "slug": "silicone-spatula-set-2",
-   "alt": "طقم سباتولا سيليكون حبتين — أدوات مائدة من متجر aqareb"
+   "alt": "طقم سباتولا سيليكون حبتين — أدوات مائدة من متجر aqareb",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256808393733530",
+   "supplier_cost_egp": 225,
+   "supplier_price_usd": 4.2
   },
   {
    "name": "ميزان رقمي صغير ٥٠٠ جرام",
    "cat": "home",
    "sub": "تنظيم مطبخ",
-   "price_egp": 1692,
+   "price_egp": 630,
    "price_usd": 31.19,
    "was_egp": 0,
    "discount": 0,
@@ -493,13 +508,18 @@
    "desc": "ميزان رقمي صغير بدقة ٠٫٠١ جرام، للذهب والفضة والقهوة والأعشاب والمطبخ. شاشة واضحة وحجم ينفع في الجيب. بنعرضه بصور المنتج نفسه، وبنسألك على التفاصيل قبل ما نأكد الطلب.",
    "mode": "hybrid",
    "slug": "digital-pocket-scale-500g",
-   "alt": "ميزان رقمي صغير ٥٠٠ جرام — تنظيم مطبخ من متجر aqareb"
+   "alt": "ميزان رقمي صغير ٥٠٠ جرام — تنظيم مطبخ من متجر aqareb",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256804050797697",
+   "supplier_cost_egp": 420,
+   "supplier_price_usd": 7.8
   },
   {
    "name": "فرّامة يدوية للثوم والأعشاب",
    "cat": "home",
    "sub": "تنظيم مطبخ",
-   "price_egp": 1576,
+   "price_egp": 590,
    "price_usd": 29.05,
    "was_egp": 0,
    "discount": 0,
@@ -512,16 +532,12 @@
    "desc": "فرّامة يدوية ٢٥٠ مل للثوم والبصل والأعشاب، بتفرم بسرعة من غير كهرباء وتتغسل بسهولة. بنعرضها بصور المنتج نفسه، وبنسألك على اللون قبل ما نأكد الطلب.",
    "mode": "hybrid",
    "slug": "manual-chopper-garlic-herb",
-   "alt": "فرّامة يدوية للثوم والأعشاب — تنظيم مطبخ من متجر aqareb"
+   "alt": "فرّامة يدوية للثوم والأعشاب — تنظيم مطبخ من متجر aqareb",
+   "brand": "بدون براند",
+   "supplier": "AliExpress",
+   "supplier_item": "3256813567611825",
+   "supplier_cost_egp": 395,
+   "supplier_price_usd": 7.26
   }
- ],
- "hero": [
-  "quartz-pocket-watch-short-chain",
-  "double-face-mechanical-pocket-watch",
-  "classic-quartz-pocket-watch-wood-case"
- ],
- "meta": {
-  "usd_egp": 54.2565,
-  "generated": "2026-12-12"
- }
+ ]
 }
